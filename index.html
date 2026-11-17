@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARKCOIN (ARK)</title>
+  <meta name="description" content="ARKCOIN (ARK) — token ERC-20 w sieci Base. Całkowita podaż: 1 000 000 000 ARK.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --orange: #F7931A;
+      --orange-dark: #D67A0F;
+      --bg: #fff8f0;
+      --text: #1a1a1a;
+      --muted: #5c5348;
+      --card: #ffffff;
+      --line: #f0e2d0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      text-align: center;
+      padding: 48px 20px 24px;
+    }
+    header img {
+      width: 96px;
+      height: 96px;
+      display: block;
+      margin: 0 auto 20px;
+    }
+    h1 {
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      font-weight: 750;
+    }
+    .symbol {
+      color: var(--orange-dark);
+      font-weight: 650;
+    }
+    main {
+      width: min(640px, calc(100% - 32px));
+      margin: 0 auto 40px;
+      flex: 1;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(247, 147, 26, 0.08);
+    }
+    .lead {
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+    dl { display: grid; gap: 16px; }
+    dt {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 650;
+      margin-bottom: 4px;
+    }
+    dd { word-break: break-all; }
+    .mono {
+      font-family: ui-monospace, "SFMono-Regular", Consolas, Menlo, monospace;
+      font-size: 0.92rem;
+    }
+    a { color: var(--orange-dark); }
+    a:hover { color: #b36200; }
+    .buy {
+      display: inline-block;
+      margin-top: 4px;
+      background: var(--orange);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 999px;
+    }
+    .buy:hover { background: var(--orange-dark); color: #fff; }
+    .risk {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 16px 20px 28px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.svg" width="96" height="96" alt="Logo ARKCOIN: pomarańczowa moneta z literą A">
+    <h1>ARKCOIN <span class="symbol">(ARK)</span></h1>
+  </header>
+  <main>
+    <div class="card">
+      <p class="lead">ARKCOIN (ARK) to token ERC-20 w sieci Base. Całkowita podaż wynosi 1&nbsp;000&nbsp;000&nbsp;000 ARK.</p>
+      <dl>
+        <div>
+          <dt>Adres kontraktu</dt>
+          <dd class="mono"><a href="https://basescan.org/token/0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5">0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5</a></dd>
+        </div>
+        <div>
+          <dt>Sieć</dt>
+          <dd>Base (chainId 8453)</dd>
+        </div>
+        <div>
+          <dt>Pula Uniswap V2 (para ARK/WETH)</dt>
+          <dd class="mono"><a href="https://basescan.org/address/0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5">0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5</a></dd>
+        </div>
+        <div>
+          <dt>Kontakt</dt>
+          <dd><a href="mailto:arkadiuszwww@gmail.com">arkadiuszwww@gmail.com</a></dd>
+        </div>
+      </dl>
+      <p style="margin-top:22px">
+        <a class="buy" href="https://app.uniswap.org/swap?chain=base&amp;outputCurrency=0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5">Kup na Uniswap</a>
+      </p>
+      <p class="risk">Kryptowaluty są ryzykowne. To nie jest porada inwestycyjna.</p>
+    </div>
+  </main>
+  <footer>ARKCOIN (ARK) · sieć Base</footer>
+</body>
+</html>
