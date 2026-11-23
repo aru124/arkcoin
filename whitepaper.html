@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARKCOIN (ARK) Whitepaper</title>
+  <meta name="description" content="Whitepaper for ARKCOIN (ARK), an early-stage community ERC-20 token on Base. Official contact: arkadiuszwww@gmail.com.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#paper">Skip to content</a>
+  <div class="topbar no-print">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><img src="logo.svg" width="32" height="32" alt=""> ARKCOIN</a>
+      <nav aria-label="Primary">
+        <a href="index.html" data-en="Home" data-pl="Strona główna">Home</a>
+        <a href="whitepaper.pdf">PDF</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-pl" aria-pressed="false">PL</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <article class="paper" id="paper">
+      <header class="doc">
+        <img src="logo.svg" width="48" height="48" alt="ARKCOIN logo">
+        <div>
+          <h1>ARKCOIN (ARK)</h1>
+          <p class="meta" data-en="Whitepaper · November 2026 · Version 1.0" data-pl="Whitepaper · listopad 2026 · wersja 1.0">Whitepaper · November 2026 · Version 1.0</p>
+        </div>
+      </header>
+      <p class="download no-print"><a href="whitepaper.pdf" data-en="Download PDF" data-pl="Pobierz PDF">Download PDF</a></p>
+
+      <h2 data-en="1. Abstract" data-pl="1. Streszczenie">1. Abstract</h2>
+      <p data-en="ARKCOIN (ticker: ARK) is an early-stage community ERC-20 token deployed on Base mainnet (chainId 8453). The total supply is 1,000,000,000 ARK, minted once at deployment. The contract source is verified on Basescan. Half of the supply was placed in a Uniswap V2 ARK/WETH pool together with 0.01 ETH; the other half is held by the creator wallet, which also holds the LP tokens. Liquidity is not locked." data-pl="ARKCOIN (symbol: ARK) to wczesny token społecznościowy ERC-20 wdrożony w sieci Base (mainnet, chainId 8453). Całkowita podaż wynosi 1 000 000 000 ARK i została wyemitowana jednorazowo przy wdrożeniu. Kod kontraktu jest zweryfikowany na Basescan. Połowa podaży trafiła do puli Uniswap V2 ARK/WETH wraz z 0,01 ETH; druga połowa jest w portfelu twórcy, który trzyma także tokeny LP. Płynność nie jest zablokowana.">ARKCOIN (ticker: ARK) is an early-stage community ERC-20 token deployed on Base mainnet (chainId 8453). The total supply is 1,000,000,000 ARK, minted once at deployment. The contract source is verified on Basescan. Half of the supply was placed in a Uniswap V2 ARK/WETH pool together with 0.01 ETH; the other half is held by the creator wallet, which also holds the LP tokens. Liquidity is not locked.</p>
+      <p data-en="This document describes the token as it exists today. It does not forecast price, promise returns, or describe a finished product. ARK is intended as a general-purpose community token. Further community channels, listing applications, and a liquidity lock are goals, not guarantees." data-pl="Ten dokument opisuje token w jego obecnym stanie. Nie prognozuje ceny, nie obiecuje zwrotów i nie opisuje skończonego produktu. ARK ma być uniwersalnym tokenem społecznościowym. Dalsze kanały społecznościowe, wnioski o notowania i blokada płynności są celami, a nie gwarancjami.">This document describes the token as it exists today. It does not forecast price, promise returns, or describe a finished product. ARK is intended as a general-purpose community token. Further community channels, listing applications, and a liquidity lock are goals, not guarantees.</p>
+
+      <h2 data-en="2. Introduction" data-pl="2. Wprowadzenie">2. Introduction</h2>
+      <p data-en="ARKCOIN was created by Arkadiusz Wójcik in Poland and launched on Base in November 2026. The project’s purpose is to provide a simple, transparent community token that can be held, transferred, and traded. No additional application, game, or on-chain product is live at the date of this paper." data-pl="ARKCOIN został stworzony przez Arkadiusza Wójcika w Polsce i uruchomiony w sieci Base w listopadzie 2026 roku. Celem projektu jest prosty i przejrzysty token społecznościowy, który można trzymać, przesyłać i wymieniać. W dacie tego dokumentu nie działa żadna dodatkowa aplikacja, gra ani produkt on-chain.">ARKCOIN was created by Arkadiusz Wójcik in Poland and launched on Base in November 2026. The project’s purpose is to provide a simple, transparent community token that can be held, transferred, and traded. No additional application, game, or on-chain product is live at the date of this paper.</p>
+      <p data-en="The official website is https://aru124.github.io/arkcoin/. The official contact email is arkadiuszwww@gmail.com. Official X and Telegram accounts are not yet available." data-pl="Oficjalna strona to https://aru124.github.io/arkcoin/. Oficjalny adres e-mail kontaktowy to arkadiuszwww@gmail.com. Oficjalne konta X i Telegram nie są jeszcze dostępne.">The official website is https://aru124.github.io/arkcoin/. The official contact email is arkadiuszwww@gmail.com. Official X and Telegram accounts are not yet available.</p>
+
+      <h2 data-en="3. Token specifications" data-pl="3. Specyfikacja tokena">3. Token specifications</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th data-en="Name" data-pl="Nazwa">Name</th><td>ARKCOIN</td></tr>
+            <tr><th data-en="Symbol" data-pl="Symbol">Symbol</th><td>ARK</td></tr>
+            <tr><th data-en="Standard" data-pl="Standard">Standard</th><td>ERC-20</td></tr>
+            <tr><th data-en="Network" data-pl="Sieć">Network</th><td>Base mainnet, chainId 8453</td></tr>
+            <tr><th data-en="Contract" data-pl="Kontrakt">Contract</th><td class="mono">0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5</td></tr>
+            <tr><th data-en="Decimals" data-pl="Miejsca dziesiętne">Decimals</th><td>18</td></tr>
+            <tr><th data-en="Total supply" data-pl="Całkowita podaż">Total supply</th><td>1,000,000,000 ARK</td></tr>
+            <tr><th data-en="Compiler" data-pl="Kompilator">Compiler</th><td>solc 0.8.24, optimizer enabled (200 runs), EVM version paris</td></tr>
+            <tr><th data-en="License" data-pl="Licencja">License</th><td>MIT</td></tr>
+            <tr><th data-en="Libraries" data-pl="Biblioteki">Libraries</th><td>OpenZeppelin ERC20, ERC20Burnable, Ownable</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 data-en="4. Tokenomics" data-pl="4. Tokenomia">4. Tokenomics</h2>
+      <p data-en="The entire supply was minted in the contract constructor to the initial owner (the creator wallet). There was no public or private sale, ICO, or IEO." data-pl="Cała podaż została wyemitowana w konstruktorze kontraktu na adres początkowego właściciela (portfel twórcy). Nie było publicznej ani prywatnej sprzedaży, ICO ani IEO.">The entire supply was minted in the contract constructor to the initial owner (the creator wallet). There was no public or private sale, ICO, or IEO.</p>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <th data-en="Liquidity pool — 50%" data-pl="Pula płynności — 50%">Liquidity pool — 50%</th>
+              <td data-en="500,000,000 ARK plus 0.01 ETH were added to a Uniswap V2 ARK/WETH pair on 16 November 2026. Pair address: 0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5." data-pl="500 000 000 ARK oraz 0,01 ETH zostało dodane do pary Uniswap V2 ARK/WETH 16 listopada 2026 roku. Adres pary: 0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5.">500,000,000 ARK plus 0.01 ETH were added to a Uniswap V2 ARK/WETH pair on 16 November 2026. Pair address: 0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5.</td>
+            </tr>
+            <tr>
+              <th data-en="Creator wallet — 50%" data-pl="Portfel twórcy — 50%">Creator wallet — 50%</th>
+              <td data-en="500,000,000 ARK remain in the creator wallet 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. That wallet also holds the LP tokens." data-pl="500 000 000 ARK pozostaje w portfelu twórcy 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Ten portfel trzyma także tokeny LP.">500,000,000 ARK remain in the creator wallet 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. That wallet also holds the LP tokens.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p data-en="Liquidity is not locked at the date of this paper. Because the creator holds both a large token balance and the LP tokens, circulating liquidity can change if those assets are sold or withdrawn. A future LP lock is a project goal for the first quarter of 2027, not a completed step." data-pl="W dacie tego dokumentu płynność nie jest zablokowana. Ponieważ twórca trzyma zarówno duży zapas tokenów, jak i tokeny LP, dostępna płynność może się zmienić, jeśli te aktywa zostaną sprzedane lub wycofane. Przyszła blokada LP jest celem na pierwszy kwartał 2027 roku, a nie wykonanym krokiem.">Liquidity is not locked at the date of this paper. Because the creator holds both a large token balance and the LP tokens, circulating liquidity can change if those assets are sold or withdrawn. A future LP lock is a project goal for the first quarter of 2027, not a completed step.</p>
+
+      <h2 data-en="5. Smart contract and security" data-pl="5. Kontrakt i bezpieczeństwo">5. Smart contract and security</h2>
+      <p data-en="The contract ArkCoin inherits OpenZeppelin’s ERC20, ERC20Burnable, and Ownable modules. The verified source is available on Basescan. No third-party security audit has been submitted at the date of this paper." data-pl="Kontrakt ArkCoin dziedziczy po modułach OpenZeppelin: ERC20, ERC20Burnable i Ownable. Zweryfikowany kod jest dostępny na Basescan. W dacie tego dokumentu nie złożono niezależnego audytu bezpieczeństwa.">The contract ArkCoin inherits OpenZeppelin’s ERC20, ERC20Burnable, and Ownable modules. The verified source is available on Basescan. No third-party security audit has been submitted at the date of this paper.</p>
+      <p data-en="Minting. There is no public mint function and no owner-only mint function. The only mint is an internal _mint call in the constructor, which minted the full initial supply of 1,000,000,000 ARK (18 decimals) to the initial owner. Additional tokens cannot be minted through the deployed contract." data-pl="Emisja. Nie ma publicznej funkcji mint ani funkcji mint zastrzeżonej dla właściciela. Jedyna emisja to wewnętrzne wywołanie _mint w konstruktorze, które przekazało całą początkową podaż 1 000 000 000 ARK (18 miejsc dziesiętnych) początkowemu właścicielowi. Dodatkowych tokenów nie można wyemitować przez wdrożony kontrakt.">Minting. There is no public mint function and no owner-only mint function. The only mint is an internal _mint call in the constructor, which minted the full initial supply of 1,000,000,000 ARK (18 decimals) to the initial owner. Additional tokens cannot be minted through the deployed contract.</p>
+      <p data-en="Burning. Through ERC20Burnable, any holder may burn their own tokens, and an approved spender may burn tokens from another account. Burns reduce total supply." data-pl="Spalanie. Dzięki ERC20Burnable każdy posiadacz może spalić własne tokeny, a zatwierdzony wydatkowca może spalić tokeny z innego konta. Spalanie zmniejsza całkowitą podaż.">Burning. Through ERC20Burnable, any holder may burn their own tokens, and an approved spender may burn tokens from another account. Burns reduce total supply.</p>
+      <p data-en="Ownership. The contract is Ownable. On-chain, the current owner is 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Ownership does not grant a minting right. The owner may transfer ownership to another address or renounce it. Standard ERC-20 functions (transfer, approve, and related methods) work as in OpenZeppelin ERC20." data-pl="Własność. Kontrakt jest Ownable. W sieci obecnym właścicielem jest 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Własność nie daje prawa do nowej emisji. Właściciel może przenieść własność na inny adres albo się jej zrzec. Standardowe funkcje ERC-20 (transfer, approve i pokrewne) działają tak jak w OpenZeppelin ERC20.">Ownership. The contract is Ownable. On-chain, the current owner is 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Ownership does not grant a minting right. The owner may transfer ownership to another address or renounce it. Standard ERC-20 functions (transfer, approve, and related methods) work as in OpenZeppelin ERC20.</p>
+
+      <h2 data-en="6. Roadmap" data-pl="6. Plan rozwoju">6. Roadmap</h2>
+      <p data-en="Later items are goals, not promises or guaranteed dates." data-pl="Późniejsze punkty są celami, a nie obietnicami ani gwarantowanymi terminami.">Later items are goals, not promises or guaranteed dates.</p>
+      <p data-en="Q4 2026 (completed): deploy ARKCOIN on Base mainnet; verify the contract on Basescan; create the Uniswap V2 ARK/WETH pool; publish the official website." data-pl="IV kwartał 2026 (wykonane): wdrożenie ARKCOIN w sieci Base; weryfikacja kontraktu na Basescan; utworzenie puli Uniswap V2 ARK/WETH; publikacja oficjalnej strony.">Q4 2026 (completed): deploy ARKCOIN on Base mainnet; verify the contract on Basescan; create the Uniswap V2 ARK/WETH pool; publish the official website.</p>
+      <p data-en="Q1 2027 (goals): open official X and Telegram channels; apply for CoinGecko and CoinMarketCap listings; lock liquidity (LP tokens)." data-pl="I kwartał 2027 (cele): uruchomienie oficjalnych kanałów X i Telegram; złożenie wniosków o wpis na CoinGecko i CoinMarketCap; zablokowanie płynności (tokenów LP).">Q1 2027 (goals): open official X and Telegram channels; apply for CoinGecko and CoinMarketCap listings; lock liquidity (LP tokens).</p>
+      <p data-en="Q2 2027 (goals): community growth; explore partnerships." data-pl="II kwartał 2027 (cele): rozwój społeczności; rozważenie partnerstw.">Q2 2027 (goals): community growth; explore partnerships.</p>
+
+      <h2 data-en="7. Team and creator" data-pl="7. Zespół i twórca">7. Team and creator</h2>
+      <p data-en="ARKCOIN is created and maintained by Arkadiusz Wójcik, Poland. There is no separate company or wider listed team at the date of this paper." data-pl="ARKCOIN tworzy i prowadzi Arkadiusz Wójcik, Polska. W dacie tego dokumentu nie ma osobnej spółki ani szerszego, formalnie wymienionego zespołu.">ARKCOIN is created and maintained by Arkadiusz Wójcik, Poland. There is no separate company or wider listed team at the date of this paper.</p>
+      <p>Official contact email: <a href="mailto:arkadiuszwww@gmail.com">arkadiuszwww@gmail.com</a></p>
+      <p data-en="Creator wallet: 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1." data-pl="Portfel twórcy: 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1.">Creator wallet: 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1.</p>
+
+      <h2 data-en="8. Legal and risk notice" data-pl="8. Informacja prawna i ryzyko">8. Legal and risk notice</h2>
+      <p data-en="This whitepaper is for information only. It is not investment, legal, or tax advice, and it is not an offer to sell or a solicitation to buy any crypto-asset. Nothing in this document is a promise of profit, yield, or price appreciation. You may lose all of the money you use to buy ARK." data-pl="Ten whitepaper ma charakter informacyjny. Nie stanowi porady inwestycyjnej, prawnej ani podatkowej i nie jest ofertą sprzedaży ani zaproszeniem do zakupu kryptoaktywa. Nic w tym dokumencie nie jest obietnicą zysku, dochodu ani wzrostu ceny. Możesz stracić wszystkie pieniądze użyte do zakupu ARK.">This whitepaper is for information only. It is not investment, legal, or tax advice, and it is not an offer to sell or a solicitation to buy any crypto-asset. Nothing in this document is a promise of profit, yield, or price appreciation. You may lose all of the money you use to buy ARK.</p>
+      <p data-en="Material risks include, among others: limited liquidity; unlocked LP tokens held by the creator; a concentrated 50% creator allocation; the absence of a third-party audit; smart-contract and blockchain risks; and the early-stage nature of the project." data-pl="Istotne ryzyka obejmują między innymi: ograniczoną płynność; niezablokowane tokeny LP w posiadaniu twórcy; skoncentrowany 50-procentowy udział twórcy; brak niezależnego audytu; ryzyka kontraktu i blockchainu oraz wczesny etap projektu.">Material risks include, among others: limited liquidity; unlocked LP tokens held by the creator; a concentrated 50% creator allocation; the absence of a third-party audit; smart-contract and blockchain risks; and the early-stage nature of the project.</p>
+      <p data-en="In the European Union, the Markets in Crypto-Assets Regulation (MiCA) and other rules may apply to the public offer or marketing of crypto-assets. The creator is based in Poland. Anyone considering a purchase should review their own legal and tax obligations, including possible reporting of crypto-asset gains, and consult a qualified adviser if needed. Do your own research." data-pl="W Unii Europejskiej do publicznej oferty lub marketingu kryptoaktywów mogą mieć zastosowanie rozporządzenie MiCA oraz inne przepisy. Twórca działa z Polski. Każdy, kto rozważa zakup, powinien sprawdzić własne obowiązki prawne i podatkowe, w tym ewentualne raportowanie zysków z kryptoaktywów, i w razie potrzeby skonsultować się z wykwalifikowanym doradcą. Zrób własny research.">In the European Union, the Markets in Crypto-Assets Regulation (MiCA) and other rules may apply to the public offer or marketing of crypto-assets. The creator is based in Poland. Anyone considering a purchase should review their own legal and tax obligations, including possible reporting of crypto-asset gains, and consult a qualified adviser if needed. Do your own research.</p>
+
+      <p class="meta" style="margin-top:28px" data-en="Document date: November 2026. Official website: https://aru124.github.io/arkcoin/" data-pl="Data dokumentu: listopad 2026. Oficjalna strona: https://aru124.github.io/arkcoin/">Document date: November 2026. Official website: https://aru124.github.io/arkcoin/</p>
+    </article>
+  </main>
+
+  <footer class="no-print">ARKCOIN (ARK) · Base mainnet · <a href="index.html">aru124.github.io/arkcoin</a></footer>
+  <script src="lang.js"></script>
+</body>
+</html>

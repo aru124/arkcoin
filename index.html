@@ -1,140 +1,197 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ARKCOIN (ARK)</title>
-  <meta name="description" content="ARKCOIN (ARK) — token ERC-20 w sieci Base. Całkowita podaż: 1 000 000 000 ARK.">
+  <title>ARKCOIN (ARK) — Official Website</title>
+  <meta name="description" content="ARKCOIN (ARK) is an early-stage community ERC-20 token on the Base network. Total supply: 1,000,000,000 ARK. Official contact: arkadiuszwww@gmail.com.">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <style>
-    :root {
-      --orange: #F7931A;
-      --orange-dark: #D67A0F;
-      --bg: #fff8f0;
-      --text: #1a1a1a;
-      --muted: #5c5348;
-      --card: #ffffff;
-      --line: #f0e2d0;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    header {
-      text-align: center;
-      padding: 48px 20px 24px;
-    }
-    header img {
-      width: 96px;
-      height: 96px;
-      display: block;
-      margin: 0 auto 20px;
-    }
-    h1 {
-      font-size: 2rem;
-      letter-spacing: 0.04em;
-      font-weight: 750;
-    }
-    .symbol {
-      color: var(--orange-dark);
-      font-weight: 650;
-    }
-    main {
-      width: min(640px, calc(100% - 32px));
-      margin: 0 auto 40px;
-      flex: 1;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: 0 8px 24px rgba(247, 147, 26, 0.08);
-    }
-    .lead {
-      margin-bottom: 20px;
-      font-size: 1.05rem;
-    }
-    dl { display: grid; gap: 16px; }
-    dt {
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      font-weight: 650;
-      margin-bottom: 4px;
-    }
-    dd { word-break: break-all; }
-    .mono {
-      font-family: ui-monospace, "SFMono-Regular", Consolas, Menlo, monospace;
-      font-size: 0.92rem;
-    }
-    a { color: var(--orange-dark); }
-    a:hover { color: #b36200; }
-    .buy {
-      display: inline-block;
-      margin-top: 4px;
-      background: var(--orange);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 700;
-      padding: 12px 22px;
-      border-radius: 999px;
-    }
-    .buy:hover { background: var(--orange-dark); color: #fff; }
-    .risk {
-      margin-top: 22px;
-      padding-top: 16px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      padding: 16px 20px 28px;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <img src="logo.svg" width="96" height="96" alt="Logo ARKCOIN: pomarańczowa moneta z literą A">
-    <h1>ARKCOIN <span class="symbol">(ARK)</span></h1>
-  </header>
-  <main>
-    <div class="card">
-      <p class="lead">ARKCOIN (ARK) to token ERC-20 w sieci Base. Całkowita podaż wynosi 1&nbsp;000&nbsp;000&nbsp;000 ARK.</p>
-      <dl>
-        <div>
-          <dt>Adres kontraktu</dt>
-          <dd class="mono"><a href="https://basescan.org/token/0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5">0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5</a></dd>
-        </div>
-        <div>
-          <dt>Sieć</dt>
-          <dd>Base (chainId 8453)</dd>
-        </div>
-        <div>
-          <dt>Pula Uniswap V2 (para ARK/WETH)</dt>
-          <dd class="mono"><a href="https://basescan.org/address/0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5">0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5</a></dd>
-        </div>
-        <div>
-          <dt>Kontakt</dt>
-          <dd><a href="mailto:arkadiuszwww@gmail.com">arkadiuszwww@gmail.com</a></dd>
-        </div>
-      </dl>
-      <p style="margin-top:22px">
-        <a class="buy" href="https://app.uniswap.org/swap?chain=base&amp;outputCurrency=0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5">Kup na Uniswap</a>
-      </p>
-      <p class="risk">Kryptowaluty są ryzykowne. To nie jest porada inwestycyjna.</p>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><img src="logo.svg" width="32" height="32" alt=""> ARKCOIN</a>
+      <nav aria-label="Primary">
+        <a href="#about" data-en="About" data-pl="O projekcie">About</a>
+        <a href="#token" data-en="Token" data-pl="Token">Token</a>
+        <a href="#tokenomics" data-en="Tokenomics" data-pl="Tokenomia">Tokenomics</a>
+        <a href="#roadmap" data-en="Roadmap" data-pl="Plan rozwoju">Roadmap</a>
+        <a href="#buy" data-en="How to buy" data-pl="Jak kupić">How to buy</a>
+        <a href="#links" data-en="Links" data-pl="Linki">Links</a>
+        <a href="#contact" data-en="Contact" data-pl="Kontakt">Contact</a>
+        <a href="whitepaper.html">Whitepaper</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-pl" aria-pressed="false">PL</button>
+      </div>
     </div>
+  </div>
+
+  <header class="hero">
+    <img src="logo.svg" width="112" height="112" alt="ARKCOIN logo: an orange coin with a white letter A">
+    <h1>ARKCOIN <span class="symbol">(ARK)</span></h1>
+    <p class="tagline" data-en="An early-stage community ERC-20 token on the Base network. No promised returns. No price predictions." data-pl="Wczesny token społecznościowy ERC-20 w sieci Base. Bez obietnicy zysków. Bez prognoz ceny.">An early-stage community ERC-20 token on the Base network. No promised returns. No price predictions.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://app.uniswap.org/swap?chain=base&amp;outputCurrency=0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5" data-en="Buy on Uniswap" data-pl="Kup na Uniswap">Buy on Uniswap</a>
+      <a class="btn btn-ghost" href="whitepaper.html" data-en="Read the whitepaper" data-pl="Przeczytaj whitepaper">Read the whitepaper</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section id="about">
+      <h2 data-en="About the project" data-pl="O projekcie">About the project</h2>
+      <p class="lead" data-en="ARKCOIN (ARK) is an early-stage, general-purpose community token. It is a standard ERC-20 asset on Base that people can hold, transfer, and trade. The project is at the beginning of its development." data-pl="ARKCOIN (ARK) to wczesny, uniwersalny token społecznościowy. Jest standardowym aktywem ERC-20 w sieci Base, które można trzymać, przesyłać i wymieniać. Projekt jest na początku rozwoju.">ARKCOIN (ARK) is an early-stage, general-purpose community token. It is a standard ERC-20 asset on Base that people can hold, transfer, and trade. The project is at the beginning of its development.</p>
+      <p data-en="The intended role of ARK is to serve a future community as a simple, transparent token. No additional product, app, or on-chain utility is live today beyond the token contract and a Uniswap V2 liquidity pool. This site describes what already exists on-chain and the goals the creator hopes to work toward." data-pl="Zamierzoną rolą ARK jest służenie przyszłej społeczności jako prosty i przejrzysty token. Dziś nie działa żaden dodatkowy produkt, aplikacja ani funkcja on-chain poza kontraktem tokena i pulą płynności Uniswap V2. Ta strona opisuje to, co już istnieje w sieci, oraz cele, do których twórca chce dążyć.">The intended role of ARK is to serve a future community as a simple, transparent token. No additional product, app, or on-chain utility is live today beyond the token contract and a Uniswap V2 liquidity pool. This site describes what already exists on-chain and the goals the creator hopes to work toward.</p>
+      <p data-en="ARKCOIN does not promise profits, price growth, or investment returns. Cryptocurrency is risky. This is not investment advice." data-pl="ARKCOIN nie obiecuje zysków, wzrostu ceny ani zwrotu z inwestycji. Kryptowaluty są ryzykowne. To nie jest porada inwestycyjna.">ARKCOIN does not promise profits, price growth, or investment returns. Cryptocurrency is risky. This is not investment advice.</p>
+    </section>
+
+    <section id="token">
+      <h2 data-en="Token details" data-pl="Szczegóły tokena">Token details</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th data-en="Name" data-pl="Nazwa">Name</th><td>ARKCOIN</td></tr>
+            <tr><th data-en="Symbol" data-pl="Symbol">Symbol</th><td>ARK</td></tr>
+            <tr><th data-en="Standard" data-pl="Standard">Standard</th><td>ERC-20</td></tr>
+            <tr><th data-en="Network" data-pl="Sieć">Network</th><td>Base mainnet (chainId 8453)</td></tr>
+            <tr>
+              <th data-en="Contract address" data-pl="Adres kontraktu">Contract address</th>
+              <td class="mono"><a href="https://basescan.org/token/0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5">0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5</a></td>
+            </tr>
+            <tr><th data-en="Decimals" data-pl="Miejsca dziesiętne">Decimals</th><td>18</td></tr>
+            <tr><th data-en="Total supply" data-pl="Całkowita podaż">Total supply</th><td>1,000,000,000 ARK</td></tr>
+            <tr><th data-en="Source verification" data-pl="Weryfikacja źródła">Source verification</th><td data-en="Verified on Basescan (contract name ArkCoin, Solidity 0.8.24, optimizer 200 runs, EVM paris, MIT license)." data-pl="Zweryfikowany na Basescan (nazwa kontraktu ArkCoin, Solidity 0.8.24, optymalizator 200 przebiegów, EVM paris, licencja MIT).">Verified on Basescan (contract name ArkCoin, Solidity 0.8.24, optimizer 200 runs, EVM paris, MIT license).</td></tr>
+            <tr><th data-en="Implementation" data-pl="Implementacja">Implementation</th><td data-en="Built with OpenZeppelin contracts: ERC20, ERC20Burnable, and Ownable." data-pl="Zbudowany na kontraktach OpenZeppelin: ERC20, ERC20Burnable i Ownable.">Built with OpenZeppelin contracts: ERC20, ERC20Burnable, and Ownable.</td></tr>
+            <tr><th data-en="Minting" data-pl="Emisja (mint)">Minting</th><td data-en="There is no public or owner mint function. The entire supply was minted once, in the constructor, to the initial owner." data-pl="Nie ma publicznej ani właścicielskiej funkcji mint. Cała podaż została wyemitowana jednorazowo, w konstruktorze, na adres początkowego właściciela.">There is no public or owner mint function. The entire supply was minted once, in the constructor, to the initial owner.</td></tr>
+            <tr><th data-en="Burning" data-pl="Spalanie (burn)">Burning</th><td data-en="Token holders may burn their own tokens (or tokens they are approved to spend) through ERC20Burnable. Burning reduces total supply." data-pl="Posiadacze mogą spalać swoje tokeny (albo tokeny, na które mają zatwierdzenie) przez ERC20Burnable. Spalanie zmniejsza całkowitą podaż.">Token holders may burn their own tokens (or tokens they are approved to spend) through ERC20Burnable. Burning reduces total supply.</td></tr>
+            <tr><th data-en="Ownership" data-pl="Własność kontraktu">Ownership</th><td data-en="The contract is Ownable. The current owner is the creator wallet 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Ownership does not allow minting new tokens. The owner may transfer or renounce ownership." data-pl="Kontrakt jest Ownable. Obecnym właścicielem jest portfel twórcy 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Własność nie pozwala emitować nowych tokenów. Właściciel może przenieść lub zrzec się własności.">The contract is Ownable. The current owner is the creator wallet 0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1. Ownership does not allow minting new tokens. The owner may transfer or renounce ownership.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tokenomics">
+      <h2 data-en="Tokenomics" data-pl="Tokenomia">Tokenomics</h2>
+      <p data-en="The total supply of 1,000,000,000 ARK was minted at deployment. The present distribution is as follows." data-pl="Całkowita podaż 1 000 000 000 ARK została wyemitowana przy wdrożeniu. Obecny podział wygląda tak:">The total supply of 1,000,000,000 ARK was minted at deployment. The present distribution is as follows.</p>
+      <div class="bars">
+        <div>
+          <div class="bar-label"><span data-en="Uniswap V2 liquidity pool" data-pl="Pula płynności Uniswap V2">Uniswap V2 liquidity pool</span><span>50% — 500,000,000 ARK</span></div>
+          <div class="bar" aria-hidden="true"><span style="width:50%"></span></div>
+        </div>
+        <div>
+          <div class="bar-label"><span data-en="Creator wallet" data-pl="Portfel twórcy">Creator wallet</span><span>50% — 500,000,000 ARK</span></div>
+          <div class="bar" aria-hidden="true"><span style="width:50%"></span></div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <th data-en="Liquidity pool" data-pl="Pula płynności">Liquidity pool</th>
+              <td data-en="A Uniswap V2 ARK/WETH pair was created on 16 November 2026 with 500,000,000 ARK and 0.01 ETH. Pair address:" data-pl="Para Uniswap V2 ARK/WETH powstała 16 listopada 2026 roku z 500 000 000 ARK i 0,01 ETH. Adres pary:">A Uniswap V2 ARK/WETH pair was created on 16 November 2026 with 500,000,000 ARK and 0.01 ETH. Pair address:</td>
+            </tr>
+            <tr>
+              <th></th>
+              <td class="mono"><a href="https://basescan.org/address/0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5">0x03B39Ed5f1870C02ba5A0A1A47c318e9d91135e5</a></td>
+            </tr>
+            <tr>
+              <th data-en="Creator allocation" data-pl="Udział twórcy">Creator allocation</th>
+              <td data-en="The creator wallet holds the remaining 500,000,000 ARK and also holds the LP tokens from the pool." data-pl="Portfel twórcy trzyma pozostałe 500 000 000 ARK, a także tokeny LP z puli.">The creator wallet holds the remaining 500,000,000 ARK and also holds the LP tokens from the pool.</td>
+            </tr>
+            <tr>
+              <th data-en="Creator wallet" data-pl="Portfel twórcy">Creator wallet</th>
+              <td class="mono"><a href="https://basescan.org/address/0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1">0x069D5be9805F9F71eb7AfA5fac3E3eD0386D2FC1</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" data-en="Liquidity is not locked at this time. The creator currently holds the LP tokens and could, in principle, withdraw liquidity. This is a material risk and is stated here so that anyone reviewing the project can see it clearly. Locking LP tokens is a stated goal for Q1 2027, not a completed action and not a guarantee." data-pl="Płynność nie jest obecnie zablokowana. Twórca trzyma tokeny LP i w zasadzie może wycofać płynność. To istotne ryzyko i jest tu podane wprost, żeby każdy mógł je ocenić. Zablokowanie tokenów LP jest celem na I kwartał 2027, a nie wykonaną czynnością i nie gwarancją.">Liquidity is not locked at this time. The creator currently holds the LP tokens and could, in principle, withdraw liquidity. This is a material risk and is stated here so that anyone reviewing the project can see it clearly. Locking LP tokens is a stated goal for Q1 2027, not a completed action and not a guarantee.</p>
+    </section>
+
+    <section id="roadmap">
+      <h2 data-en="Roadmap" data-pl="Plan rozwoju">Roadmap</h2>
+      <p data-en="Items marked as goals are intentions, not promises or delivery dates." data-pl="Punkty oznaczone jako cele to zamierzenia, a nie obietnice ani gwarantowane terminy.">Items marked as goals are intentions, not promises or delivery dates.</p>
+      <h3>Q4 2026 <span class="done" data-en="Completed" data-pl="Wykonane">Completed</span></h3>
+      <ul>
+        <li data-en="ARKCOIN deployed on Base mainnet." data-pl="Wdrożenie ARKCOIN w sieci Base (mainnet).">ARKCOIN deployed on Base mainnet.</li>
+        <li data-en="Contract source verified on Basescan." data-pl="Weryfikacja kodu źródłowego na Basescan.">Contract source verified on Basescan.</li>
+        <li data-en="Uniswap V2 ARK/WETH pool created." data-pl="Utworzenie puli Uniswap V2 ARK/WETH.">Uniswap V2 ARK/WETH pool created.</li>
+        <li data-en="Official website published." data-pl="Publikacja oficjalnej strony.">Official website published.</li>
+      </ul>
+      <h3>Q1 2027 <span class="planned" data-en="Goals" data-pl="Cele">Goals</span></h3>
+      <ul>
+        <li data-en="Open official X (Twitter) and Telegram channels." data-pl="Uruchomienie oficjalnych kanałów X (Twitter) i Telegram.">Open official X (Twitter) and Telegram channels.</li>
+        <li data-en="Apply for CoinGecko and CoinMarketCap listings." data-pl="Złożenie wniosków o wpis na CoinGecko i CoinMarketCap.">Apply for CoinGecko and CoinMarketCap listings.</li>
+        <li data-en="Lock liquidity (LP tokens)." data-pl="Zablokowanie płynności (tokenów LP).">Lock liquidity (LP tokens).</li>
+      </ul>
+      <h3>Q2 2027 <span class="planned" data-en="Goals" data-pl="Cele">Goals</span></h3>
+      <ul>
+        <li data-en="Grow the community around the token." data-pl="Rozwój społeczności wokół tokena.">Grow the community around the token.</li>
+        <li data-en="Explore partnerships." data-pl="Rozważenie współpracy i partnerstw.">Explore partnerships.</li>
+      </ul>
+    </section>
+
+    <section id="buy">
+      <h2 data-en="How to buy" data-pl="Jak kupić">How to buy</h2>
+      <div class="steps">
+        <div class="step">
+          <strong data-en="1. Use a Base-compatible wallet" data-pl="1. Użyj portfela zgodnego z siecią Base">1. Use a Base-compatible wallet</strong>
+          <span data-en="Install MetaMask or another Ethereum wallet that supports custom networks." data-pl="Zainstaluj MetaMask albo inny portfel Ethereum, który obsługuje własne sieci.">Install MetaMask or another Ethereum wallet that supports custom networks.</span>
+        </div>
+        <div class="step">
+          <strong data-en="2. Connect to Base" data-pl="2. Połącz się z siecią Base">2. Connect to Base</strong>
+          <span data-en="Add or select the Base network (chainId 8453). You will need a small amount of ETH on Base to pay transaction fees." data-pl="Dodaj albo wybierz sieć Base (chainId 8453). Do opłat za transakcje potrzebna będzie niewielka ilość ETH w sieci Base.">Add or select the Base network (chainId 8453). You will need a small amount of ETH on Base to pay transaction fees.</span>
+        </div>
+        <div class="step">
+          <strong data-en="3. Swap on Uniswap" data-pl="3. Wymień na Uniswap">3. Swap on Uniswap</strong>
+          <span data-en="Open Uniswap on Base and swap ETH for ARK using the official contract address." data-pl="Otwórz Uniswap w sieci Base i wymień ETH na ARK, korzystając z oficjalnego adresu kontraktu.">Open Uniswap on Base and swap ETH for ARK using the official contract address.</span>
+        </div>
+      </div>
+      <p class="actions" style="justify-content:flex-start;margin-top:18px">
+        <a class="btn btn-primary" href="https://app.uniswap.org/swap?chain=base&amp;outputCurrency=0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5" data-en="Open Uniswap (ARK)" data-pl="Otwórz Uniswap (ARK)">Open Uniswap (ARK)</a>
+      </p>
+      <p class="note" data-en="Always check that the token contract is 0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5 before you swap or add the token to a wallet. Anyone can create a token with a similar name." data-pl="Zawsze sprawdź, czy adres kontraktu to 0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5, zanim wymienisz token albo dodasz go do portfela. Każdy może utworzyć token o podobnej nazwie.">Always check that the token contract is 0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5 before you swap or add the token to a wallet. Anyone can create a token with a similar name.</p>
+    </section>
+
+    <section id="links">
+      <h2 data-en="Official links" data-pl="Oficjalne linki">Official links</h2>
+      <div class="links">
+        <a href="https://basescan.org/token/0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5">Basescan token<span data-en="Token page and transfers" data-pl="Strona tokena i transfery">Token page and transfers</span></a>
+        <a href="https://basescan.org/address/0x0d3bFFc7231ea2AeA29bf72b8fbb85370E9f51f5#code">Contract source<span data-en="Verified source on Basescan" data-pl="Zweryfikowany kod na Basescan">Verified source on Basescan</span></a>
+        <a href="https://github.com/aru124/arkcoin">GitHub repository<span data-en="Source of this website" data-pl="Źródło tej strony">Source of this website</span></a>
+        <a href="https://www.geckoterminal.com/base/pools/0x03b39ed5f1870c02ba5a0a1a47c318e9d91135e5">GeckoTerminal<span data-en="ARK/WETH pool chart" data-pl="Wykres puli ARK/WETH">ARK/WETH pool chart</span></a>
+        <a href="whitepaper.html">Whitepaper<span data-en="HTML version" data-pl="Wersja HTML">HTML version</span></a>
+        <a href="whitepaper.pdf">Whitepaper PDF<span data-en="Downloadable document" data-pl="Dokument do pobrania">Downloadable document</span></a>
+      </div>
+      <p style="margin-top:16px" data-en="Social profiles" data-pl="Profile społecznościowe">Social profiles</p>
+      <div class="soon">
+        <span data-en="X (Twitter) — coming soon" data-pl="X (Twitter) — wkrótce">X (Twitter) — coming soon</span>
+        <span data-en="Telegram — coming soon" data-pl="Telegram — wkrótce">Telegram — coming soon</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 data-en="Contact" data-pl="Kontakt">Contact</h2>
+      <div class="contact-box">
+        <p><span class="contact-label">Official contact email:</span> <a href="mailto:arkadiuszwww@gmail.com">arkadiuszwww@gmail.com</a></p>
+        <p data-en="Creator: Arkadiusz Wójcik, Poland." data-pl="Twórca: Arkadiusz Wójcik, Polska.">Creator: Arkadiusz Wójcik, Poland.</p>
+      </div>
+    </section>
+
+    <section id="risk">
+      <h2 data-en="Risk disclaimer" data-pl="Zastrzeżenie ryzyka">Risk disclaimer</h2>
+      <div class="disclaimer">
+        <p data-en="Cryptocurrency is high risk. You may lose all of the money you put in. The value of ARK can change quickly and may fall to zero. Liquidity is limited and is not locked. The creator holds 50% of the supply and the LP tokens." data-pl="Kryptowaluty są obarczone wysokim ryzykiem. Możesz stracić wszystkie wpłacone pieniądze. Wartość ARK może się szybko zmieniać i spaść do zera. Płynność jest ograniczona i nie jest zablokowana. Twórca trzyma 50% podaży oraz tokeny LP.">Cryptocurrency is high risk. You may lose all of the money you put in. The value of ARK can change quickly and may fall to zero. Liquidity is limited and is not locked. The creator holds 50% of the supply and the LP tokens.</p>
+        <p data-en="This website and the whitepaper are for information only. They are not investment, legal, or tax advice, and they are not an offer to sell or a solicitation to buy any asset. ARKCOIN does not promise profit or price appreciation." data-pl="Ta strona i whitepaper mają charakter informacyjny. Nie stanowią porady inwestycyjnej, prawnej ani podatkowej i nie są ofertą sprzedaży ani zaproszeniem do zakupu jakiegokolwiek aktywa. ARKCOIN nie obiecuje zysku ani wzrostu ceny.">This website and the whitepaper are for information only. They are not investment, legal, or tax advice, and they are not an offer to sell or a solicitation to buy any asset. ARKCOIN does not promise profit or price appreciation.</p>
+        <p data-en="In the European Union, crypto-asset rules including MiCA may apply. Anyone in Poland or the EU should consider their own legal and tax obligations and, if needed, consult a qualified adviser. Do your own research." data-pl="W Unii Europejskiej mogą mieć zastosowanie przepisy dotyczące kryptoaktywów, w tym MiCA. Osoby w Polsce i w UE powinny uwzględnić własne obowiązki prawne i podatkowe, a w razie potrzeby skonsultować się z wykwalifikowanym doradcą. Zrób własny research.">In the European Union, crypto-asset rules including MiCA may apply. Anyone in Poland or the EU should consider their own legal and tax obligations and, if needed, consult a qualified adviser. Do your own research.</p>
+      </div>
+    </section>
   </main>
-  <footer>ARKCOIN (ARK) · sieć Base</footer>
+
+  <footer>ARKCOIN (ARK) · Base mainnet · <a href="https://aru124.github.io/arkcoin/">aru124.github.io/arkcoin</a></footer>
+  <script src="lang.js"></script>
 </body>
 </html>
